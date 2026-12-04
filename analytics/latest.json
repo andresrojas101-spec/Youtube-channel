@@ -1,8 +1,8 @@
 {
-  "generado": "2026-12-03T13:20:16+00:00",
+  "generado": "2026-12-04T19:42:17+00:00",
   "periodo": [
-    "2026-11-05",
-    "2026-12-03"
+    "2026-11-06",
+    "2026-12-04"
   ],
   "canal": {
     "id": "UC0Yq4-kGSjmC5bqS_s_z_5A",
@@ -12,29 +12,8 @@
     "hiddenSubscriberCount": false,
     "videoCount": "0"
   },
-  "videos": [
-    {
-      "video": "swcIGTS9IXo",
-      "views": 1,
-      "estimatedMinutesWatched": 0,
-      "averageViewDuration": 57,
-      "averageViewPercentage": 10.3,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "subscribersGained": 0,
-      "titulo": "David y Goliat: la historia completa como la cuenta la Biblia",
-      "publicado": "2026-11-05T22:14:46Z",
-      "duracion": "PT9M18S"
-    }
-  ],
+  "videos": [],
   "diario": [
-    {
-      "day": "2026-11-05",
-      "views": 1,
-      "estimatedMinutesWatched": 0,
-      "subscribersGained": 0
-    },
     {
       "day": "2026-11-06",
       "views": 0,
@@ -181,6 +160,12 @@
     },
     {
       "day": "2026-11-30",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 0
+    },
+    {
+      "day": "2026-12-01",
       "views": 0,
       "estimatedMinutesWatched": 0,
       "subscribersGained": 0
